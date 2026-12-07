@@ -1,0 +1,3 @@
+Split sizes using stratified 60/20/20 splitting, random_state=21:
+V1: train 480, validation 160, test 160
+V2: train 240, validation 80, test 80
